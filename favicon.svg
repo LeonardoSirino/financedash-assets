@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141c38"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="sp-line" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c83ff"/>
+      <stop offset="65%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="sp-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7c83ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sp-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#7c83ff" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M12 46 L24 38 L34 41 L50 18 L50 50 L12 50 Z" fill="url(#sp-fill)"/>
+  <path d="M12 46 L24 38 L34 41 L50 18" fill="none" stroke="url(#sp-line)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="18" r="5" fill="#22c55e"/>
+</svg>
